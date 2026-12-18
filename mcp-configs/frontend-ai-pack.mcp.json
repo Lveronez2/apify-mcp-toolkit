@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-frontend-ai": {
+      "url": "https://mcp.apify.com?actors=lveronez2/design-system-brand-extractor,lveronez2/prelaunch-website-qa-auditor,lveronez2/docs-to-context-mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-b2b-intel": {
+      "url": "https://mcp.apify.com?actors=lveronez2/domain-company-intel,lveronez2/sec-funding-sales-triggers,lveronez2/fmcsa-carrier-risk-monitor,lveronez2/epa-facility-change-monitor",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-web-b2b-toolkit": {
+      "url": "https://mcp.apify.com?actors=lveronez2/design-system-brand-extractor,lveronez2/prelaunch-website-qa-auditor,lveronez2/docs-to-context-mcp,lveronez2/domain-company-intel,lveronez2/sec-funding-sales-triggers,lveronez2/fmcsa-carrier-risk-monitor,lveronez2/epa-facility-change-monitor",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_TOKEN"
+      }
+    }
+  }
+}
